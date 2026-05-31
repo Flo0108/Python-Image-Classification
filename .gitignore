@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model/cache files
+.cache/
+*.pt
+*.pth
+
+# Exported masks
+export_masks/
+exports/
+
+# User datasets/images
+data/
+images/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Tkinter temp files
+*.tmp
